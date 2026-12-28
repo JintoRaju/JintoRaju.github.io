@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="500" viewBox="0 0 1024 500">
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#073E49"/><stop offset="1" stop-color="#086B72"/></linearGradient>
+ <linearGradient id="ocean" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#e1fff6"/><stop offset="1" stop-color="#8cded0"/></linearGradient>
+</defs>
+<rect width="1024" height="500" fill="url(#bg)"/>
+<circle cx="785" cy="250" r="245" fill="none" stroke="#9ceadd" opacity=".12" stroke-width="1.5"/>
+<circle cx="785" cy="250" r="213" fill="none" stroke="#9ceadd" opacity=".22" stroke-width="1.5"/>
+<path d="M566 93 Q920 -38 974 351 Q659 528 556 263" stroke="#9ceadd" opacity=".24" stroke-width="2" stroke-dasharray="5 12" fill="none"/>
+<g transform="translate(785 250) rotate(-12) scale(4.05) translate(-54 -54)">
+ <circle cx="54" cy="54" r="40" fill="url(#ocean)"/>
+ <path fill="#14968A" d="M20,39 L31,25 L46,22 L50,34 L43,43 L31,45 L34,53 L48,59 L51,73 L43,86 L36,74 L33,61 L20,53 Z M65,24 L83,32 L88,44 L78,50 L67,47 L60,57 L69,66 L65,82 L57,89 L53,72 L58,59 L55,45 Z M80,72 L88,75 L84,83 L77,82 Z"/>
+ <path stroke="#075E68" stroke-width="1.2" fill="none" d="M14,54 H94 M54,14 C24,30 24,78 54,94 M54,14 C84,30 84,78 54,94"/>
+</g>
+<circle cx="624" cy="102" r="6" fill="#f9c777"/><circle cx="944" cy="390" r="5" fill="#f9c777"/>
+<path d="M66 103 H144" stroke="#F7C778" stroke-width="6" stroke-linecap="round"/>
+<g font-family="DejaVu Sans" fill="#fff">
+<text x="62" y="184" font-size="59" font-weight="700">My World</text>
+<text x="62" y="259" font-size="73" font-weight="700">Explorer</text>
+<text x="66" y="322" font-size="24" fill="#BEE9E4">Discover the world. Play to learn.</text>
+<text x="66" y="405" font-size="18" fill="#BEE9E4">JVR Digital Technologies</text>
+</g>
+</svg>
