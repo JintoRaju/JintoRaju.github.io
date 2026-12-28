@@ -11,3 +11,5 @@ Official developer website. Static HTML and CSS, hosted on GitHub Pages.
 - daily-grace-privacy.html remains a compatibility copy of the Vachana Deepam policy.
 
 No public Scripture content, links to review binaries, or publisher-added tracking scripts. App availability and licensing status must be updated only when verified. Existing shifttracker-updates.json remains unchanged.
+
+- Family Budget Planner: family-budget-planner.html, family-budget-planner-privacy.html, family-budget-planner-terms.html, family-budget-planner-support.html. Offline-first pre-release v0.3.x with optional one-time Pro.
