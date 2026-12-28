@@ -8,6 +8,7 @@ Official developer website. Static HTML and CSS, hosted on GitHub Pages.
 - My Habit & Routine Tracker: my-habit-routine-tracker.html, my-habit-routine-tracker-privacy.html, my-habit-routine-tracker-support.html. Free, offline-first closed testing candidate v0.2.1.
 - My Auto Recorder: my-auto-recorder.html, my-auto-recorder-privacy.html, my-auto-recorder-terms.html, my-auto-recorder-support.html. Development preview v0.3.1; local media and visible capture.
 - My Vehicle Tracker: my-vehicle-tracker.html, my-vehicle-tracker-privacy.html, my-vehicle-tracker-terms.html, my-vehicle-tracker-support.html. Offline-first vehicle records, photo/PDF receipts and optional lifetime Pro.
+- LogicGrig: logicgrig.html, logicgrig-privacy.html, logicgrig-terms.html, logicgrig-support.html. Offline-first puzzles and same-device play; ads disabled by default and live Pro requires configuration.
 - Policy and support directories: policies.html and help.html.
 - daily-grace-privacy.html remains a compatibility copy of the Vachana Deepam policy.
 
