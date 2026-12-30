@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="500" viewBox="0 0 1024 500">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0a3838"/><stop offset="1" stop-color="#126f63"/></linearGradient></defs>
+<rect width="1024" height="500" fill="url(#bg)"/>
+<circle cx="890" cy="70" r="220" fill="#57b7a2" opacity=".12"/><circle cx="935" cy="470" r="175" fill="#57b7a2" opacity=".13"/>
+<text x="65" y="127" font-family="DejaVu Sans" font-size="24" font-weight="700" fill="#a9ead8" letter-spacing="2">MY FIXBOOK</text>
+<text x="65" y="205" font-family="DejaVu Sans" font-size="55" font-weight="700" fill="#fff">Fix it once.</text>
+<text x="65" y="276" font-family="DejaVu Sans" font-size="55" font-weight="700" fill="#fff">Remember it</text>
+<text x="65" y="347" font-family="DejaVu Sans" font-size="55" font-weight="700" fill="#f5b84e">forever.</text>
+<text x="66" y="407" font-family="DejaVu Sans" font-size="20" fill="#c1eee2">Problems • Attempts • Working solutions</text>
+<g transform="translate(665 75)"><rect x="14" y="15" width="248" height="348" rx="26" fill="#082928" opacity=".45"/><rect x="0" y="0" width="248" height="348" rx="26" fill="#e9fff5"/><rect x="0" y="0" width="38" height="348" rx="19" fill="#97d8c7"/>
+<rect x="60" y="35" width="140" height="16" rx="8" fill="#176b62"/><rect x="60" y="74" width="110" height="10" rx="5" fill="#8fc3b7"/>
+<rect x="55" y="116" width="166" height="58" rx="14" fill="#d2eee4"/><circle cx="79" cy="145" r="11" fill="#bf6b65"/><path d="M73 139l12 12m0-12l-12 12" stroke="#fff" stroke-width="3"/><rect x="100" y="137" width="90" height="5" rx="2" fill="#669c91"/><rect x="100" y="149" width="62" height="5" rx="2" fill="#9dc4b8"/>
+<rect x="55" y="190" width="166" height="58" rx="14" fill="#c8ecdc"/><circle cx="79" cy="219" r="11" fill="#168469"/><path d="M73 219l5 5 8-10" stroke="#fff" stroke-width="3" fill="none"/><rect x="100" y="211" width="90" height="5" rx="2" fill="#669c91"/><rect x="100" y="223" width="62" height="5" rx="2" fill="#9dc4b8"/>
+<circle cx="216" cy="286" r="64" fill="#f5b84e" stroke="#e9fff5" stroke-width="10"/><path d="M187 287l20 20 39-44" fill="none" stroke="#133e38" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/></g></svg>
