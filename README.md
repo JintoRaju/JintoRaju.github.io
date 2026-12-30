@@ -2,7 +2,7 @@
 
 Official developer website, static HTML and CSS hosted on GitHub Pages.
 
-## App inventory (reviewed 29 December 2026)
+## App inventory (reviewed 30 December 2026)
 
 The versions below are repository source versions, not Play Store release claims. The source repositories are private; this site contains only public-facing information.
 
@@ -19,6 +19,8 @@ The versions below are repository source versions, not Play Store release claims
 | My Auto Recorder | 0.3.1+4 | `com.jvrdigitaltechnologies.autorecorder` | [Overview](my-auto-recorder.html) | [Privacy](my-auto-recorder-privacy.html) | [Terms](my-auto-recorder-terms.html) | [Support](my-auto-recorder-support.html) |
 | Vachana Deepam | 1.0.0-rc.2+9 | `com.jvrdigitaltechnologies.daily_grace` | [Overview](vachana-deepam.html) | [Privacy](vachana-deepam-privacy.html) | [Terms](vachana-deepam-terms.html) | [Support](vachana-deepam-support.html) |
 | Remind Me | 0.4.0+4 | `com.jvrdigitaltechnologies.remindme` | [Overview](remind-me.html) | [Privacy](remind-me-privacy.html) | [Terms](remind-me-terms.html) | [Support](remind-me-support.html) |
+
+| My Phone Finder | 0.2.0+4 | `com.jvrdigitaltechnologies.phonefinder` | [Overview](my-phone-finder.html) | [Privacy](my-phone-finder-privacy.html) | [Terms](my-phone-finder-terms.html) | [Support](my-phone-finder-support.html) |
 
 ## Synchronization checklist
 
