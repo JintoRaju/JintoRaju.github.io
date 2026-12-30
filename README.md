@@ -24,6 +24,8 @@ The versions below are repository source versions, not Play Store release claims
 
 | My Document Expiry Tracker | 0.4.0+4 | `com.jvrdigitaltechnologies.documentexpirytracker` | [Overview](my-document-expiry-tracker.html) | [Privacy](my-document-expiry-tracker-privacy.html) | [Terms](my-document-expiry-tracker-terms.html) | [Support](my-document-expiry-tracker-support.html) |
 
+| My Home Inventory & Warranty Tracker | 0.3.0+3 | `com.jvrdigitaltechnologies.homeinventory` | [Overview](my-home-inventory.html) | [Privacy](my-home-inventory-privacy.html) | [Terms](my-home-inventory-terms.html) | [Support](my-home-inventory-support.html) |
+
 ## Synchronization checklist
 
 - Compare app name, package ID, pubspec version, README, Android permissions, SDK dependencies, runtime data practices and in-app legal text before updating the product and policy pages.
