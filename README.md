@@ -26,6 +26,8 @@ The versions below are repository source versions, not Play Store release claims
 
 | My Home Inventory & Warranty Tracker | 0.3.0+3 | `com.jvrdigitaltechnologies.homeinventory` | [Overview](my-home-inventory.html) | [Privacy](my-home-inventory-privacy.html) | [Terms](my-home-inventory-terms.html) | [Support](my-home-inventory-support.html) |
 
+| My Quick Photo Notes | 0.3.0+3 | `com.jvrdigitaltechnologies.quickphotonotes` | [Overview](my-quick-photo-notes.html) | [Privacy](my-quick-photo-notes-privacy.html) | [Terms](my-quick-photo-notes-terms.html) | [Support](my-quick-photo-notes-support.html) |
+
 ## Synchronization checklist
 
 - Compare app name, package ID, pubspec version, README, Android permissions, SDK dependencies, runtime data practices and in-app legal text before updating the product and policy pages.
