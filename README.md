@@ -22,6 +22,8 @@ The versions below are repository source versions, not Play Store release claims
 
 | My Phone Finder | 0.2.1+5 | `com.jvrdigitaltechnologies.phonefinder` | [Overview](my-phone-finder.html) | [Privacy](my-phone-finder-privacy.html) | [Terms](my-phone-finder-terms.html) | [Support](my-phone-finder-support.html) |
 
+| My Document Expiry Tracker | 0.4.0+4 | `com.jvrdigitaltechnologies.documentexpirytracker` | [Overview](my-document-expiry-tracker.html) | [Privacy](my-document-expiry-tracker-privacy.html) | [Terms](my-document-expiry-tracker-terms.html) | [Support](my-document-expiry-tracker-support.html) |
+
 ## Synchronization checklist
 
 - Compare app name, package ID, pubspec version, README, Android permissions, SDK dependencies, runtime data practices and in-app legal text before updating the product and policy pages.
